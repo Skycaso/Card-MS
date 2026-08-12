@@ -1,0 +1,10 @@
+{
+  "name": "名片王 CardMind - 智慧名片掃描與管理",
+  "description": "AI 紙本名片自動 OCR 辨識、聯絡人資料庫、多維搜尋與標籤分類、電子名片與 vCard 產出、Supabase 連接與 Excel (xlsx) 匯出",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
